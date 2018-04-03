@@ -33,5 +33,5 @@ Members (5)
 * Jeanne Vu (Project Lead, 3D Modeling)
 * Connie Du (Unity Programmer)
 * Kevin Lai (Unity Programmer)
-* 
-* 
+* (3D Modeling)
+* (3D Modeling)
