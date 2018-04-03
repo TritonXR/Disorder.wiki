@@ -18,17 +18,20 @@ Members(4)
 * Jeanne Vu (Project Lead)
 * Minh Duong (Unity Programmer)
 * Jadon Jin (Unity Programmer)
+* Hunter Lai (Unity Programmer)
 
 Spring 2017 (Intermediate)
 
-Members()
-* Jeanne Vu (Project Lead)
+Members(3)
+* Jeanne Vu (Project Lead, 3D Modeling)
 * Connie Du (Unity Programmer)
 * Kevin Lai (Unity Programmer)
 
 Winter 2017 (Intermediate)
 
-Members ()
-* Jeanne Vu (Project Lead)
+Members (5)
+* Jeanne Vu (Project Lead, 3D Modeling)
 * Connie Du (Unity Programmer)
 * Kevin Lai (Unity Programmer)
+* 
+* 
