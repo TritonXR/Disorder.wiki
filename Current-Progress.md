@@ -13,5 +13,5 @@ The third test, which we are currently developing, is a more quantitative versio
 
 [Need to add image for Water Test setup here]
 
-
+For this test, we have divided the height of the liquid into 5 equal parts. 
 [Need to add progress image for Water Test setup here]
