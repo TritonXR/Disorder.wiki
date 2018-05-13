@@ -9,10 +9,10 @@ In the Cutting Test, users are asked to cut various models of food. Since Parkin
 
 [Need to add image for Cutting Test here]
 
-The third test, which we are currently developing, is a more quantitative version of an existing test for Dyskinesia in Parkinson's patients. Patients are asked to move a cup of water/coffee from one end of the table to another along an arc. Meanwhile, the amount of "liquid" spilled will be quantified after the user sets the cup down. We have currently implemented the setup for the test and are working on having the height of the liquid's meniscus decrease when tilting the mug at moderate angles.
+The third test is a more quantitative version of an existing test for Dyskinesia in Parkinson's patients. Patients are asked to move a cup of water/coffee from one end of the table to the other. Meanwhile, the amount of "liquid" spilled will be quantified after the user sets the cup down.
 
 [Need to add image for Water Test setup here]
 
-For this test, we have divided the height of the liquid into 5 equal parts. 
+For this test, we have divided the height of the liquid into 10 cylinders. Each cylinder has a specific angular threshold that will cause the topmost cylinder to disappear suprathreshold. 
 
 [Need to add progress image for Water Test setup here]
