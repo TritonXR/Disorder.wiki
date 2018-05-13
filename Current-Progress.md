@@ -1,5 +1,4 @@
-We have implemented 2/3 tests intended for analyzing Parkinson's patients: 1. Tremor Test, and 2. Cutting Test.
-Both tests were developed to reflect measurements from the UPDRS and SE-ADL exams. 
+We have implemented 3/3 tests intended for analyzing Parkinson's patients: 1. Tremor Test, 2. Cutting Test, and 3. Water Test. All tests were developed to reflect measurements from the MDS-UPDRS, MDS-UDysRS, and SE-ADL exams. 
 
 In the Tremor Test, we use the position data generated from the user's controllers at 2 instructed positions to differentiate essential tremor vs. Parkinstonian tremor. At the first position, the user is instructed to hold out his/her arms parallel to the floor (active phase). At the second position, the user is asked to rest the controllers is his/her lap (resting phase). In patients with essential tremor, we expect tremors to be present mainly in the active phase. Meanwhile, we expect Parkinson's patients to be marked with tremor throughout both the active and resting phase.
 
@@ -9,7 +8,7 @@ In the Cutting Test, users are asked to cut various models of food. Since Parkin
 
 [Need to add image for Cutting Test here]
 
-The third test is a more quantitative version of an existing test for Dyskinesia in Parkinson's patients. Patients are asked to move a cup of water/coffee from one end of the table to the other. Meanwhile, the amount of "liquid" spilled will be quantified after the user sets the cup down.
+The third test, the Water Test, is a more quantitative version of an existing test for Dyskinesia in Parkinson's patients. Patients are asked to move a cup of water/coffee from one end of the table to the other. Meanwhile, the amount of "liquid" spilled will be quantified after the user sets the cup down.
 
 [Need to add image for Water Test setup here]
 
